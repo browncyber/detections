@@ -14,7 +14,7 @@ Run these commands in a clean Python environment from the repository root.
 
 ```sh
 pip install "sigma-cli==4.0.0" "pysigma-backend-sqlite==2.1.1"
-sigma check -x escaped_wildcard rules/
+sigma check --fail-on-issues --fail-on-error -x escaped_wildcard rules/
 python tests/run_tests.py
 ```
 
